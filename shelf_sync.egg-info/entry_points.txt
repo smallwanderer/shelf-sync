@@ -1,0 +1,2 @@
+[console_scripts]
+shelf-sync = shelf_sync.cli:app
